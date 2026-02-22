@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Yatin Deokar – Senior Software Engineer with 10+ years of experience building scalable, secure, AI-assisted mobile systems for enterprise products.">
+    <meta name="keywords"
+        content="Flutter Engineer, Senior Software Engineer, AI Automation, Mobile Architect, Team Lead, Enterprise Security, Cross-Platform Development, BLoC, CI/CD, Yatin Deokar">
+    <meta name="author" content="Yatin Deokar">
+    <meta name="robots" content="index, follow">
+
+    <!-- OpenGraph Tags -->
+    <meta property="og:title" content="Yatin Deokar – Senior Software Engineer | AI & Automation Architect">
+    <meta property="og:description"
+        content="Building scalable, secure, AI-assisted mobile systems for enterprise products. 10+ years of experience in Flutter, Android, and AI-driven automation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yatindeokar.github.io">
+    <meta property="og:image" content="https://yatindeokar.github.io/og-image.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yatin Deokar – Senior Software Engineer">
+    <meta name="twitter:description"
+        content="Building scalable, secure, AI-assisted mobile systems for enterprise products.">
+
+    <title>Yatin Deokar – Senior Software Engineer | AI & Automation Architect</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yatindeokar.github.io">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yatin Deokar",
+    "jobTitle": "Senior Software Engineer (Flutter)",
+    "description": "Senior Software Engineer with 10+ years of experience building scalable, secure, AI-assisted mobile systems.",
+    "url": "https://yatindeokar.github.io",
+    "sameAs": [
+      "https://github.com/yatindeokar",
+      "https://in.linkedin.com/in/yatin-deokar-673a30106"
+    ],
+    "knowsAbout": ["Flutter", "Dart", "Android", "AI Automation", "Mobile Architecture", "Enterprise Security"]
+  }
+  </script>
+</head>
+
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Home">
+                <span class="logo-text">YD</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#tech-stack" class="nav-link" role="menuitem">Tech Stack</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+                <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-animation"></div>
+        <canvas id="heroCanvas" class="hero-canvas"></canvas>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge animate-fade-in">
+                        <span class="badge-dot"></span>
+                        Building AI-powered Developer Productivity Tools
+                    </div>
+                    <h1 class="hero-name animate-fade-in-up">Yatin Deokar</h1>
+                    <p class="hero-title animate-fade-in-up delay-1">
+                        Senior Software Engineer <span class="separator">|</span>
+                        10+ Years Experience
+                    </p>
+                    <p class="hero-statement animate-fade-in-up delay-2">
+                        I build scalable, secure, AI-assisted mobile systems for enterprise products.
+                        I combine strong Flutter architecture with intelligent automation to improve
+                        engineering productivity and product quality.
+                    </p>
+                    <div class="hero-cta animate-fade-in-up delay-3">
+                        <a href="yatin_resume.pdf" download="Yatin_Deokar_Resume.pdf" class="btn btn-primary" id="downloadResume">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                            View Projects
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            Contact Me
+                        </a>
+                    </div>
+                    <div class="hero-social animate-fade-in-up delay-4">
+                        <a href="https://github.com/yatindeokar" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub Profile">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://in.linkedin.com/in/yatin-deokar-673a30106" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-avatar animate-fade-in delay-2">
+                    <div class="avatar-orbit avatar-orbit-1"></div>
+                    <div class="avatar-orbit avatar-orbit-2"></div>
+                    <div class="avatar-ring">
+                        <img src="profile.jpg" alt="Yatin Deokar" class="avatar-image">
+                    </div>
+                    <div class="avatar-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator animate-fade-in delay-4">
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Engineering Excellence, Powered by AI</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-lead">
+                        Senior Software Engineer with 10+ years of experience building scalable Android &amp;
+                        cross-platform applications across fintech, telecom, logistics, consulting, and SaaS
+                        product companies. Passionate about AI-driven automation, developer productivity,
+                        and secure enterprise mobile systems.
+                    </p>
+                    <div class="strengths-grid">
+                        <div class="strength-item">
+                            <span class="strength-icon">🚀</span>
+                            <div>
+                                <h3>Scalable Flutter Architecture</h3>
+                                <p>BLoC, Provider, GetX, MVVM</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">🤖</span>
+                            <div>
+                                <h3>AI Agent Development</h3>
+                                <p>Workflow Automation &amp; Productivity</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">🔐</span>
+                            <div>
+                                <h3>Enterprise Mobile Security</h3>
+                                <p>Encryption &amp; Compliance</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">📱</span>
+                            <div>
+                                <h3>Android to Flutter Migration</h3>
+                                <p>Native to Cross-Platform</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">🔄</span>
+                            <div>
+                                <h3>CI/CD &amp; Release Engineering</h3>
+                                <p>GitHub Actions, Buildkite</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">👨‍🏫</span>
+                            <div>
+                                <h3>Technical Leadership</h3>
+                                <p>Mentorship &amp; Team Growth</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">🏗</span>
+                            <div>
+                                <h3>System Design</h3>
+                                <p>API Architecture &amp; Patterns</p>
+                            </div>
+                        </div>
+                        <div class="strength-item">
+                            <span class="strength-icon">⚡</span>
+                            <div>
+                                <h3>Performance Optimization</h3>
+                                <p>Speed, Reliability, Stability</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Career</span>
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-subtitle">Impact-driven engineering across enterprise SaaS, fintech, telecom &amp;
+                    logistics</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Highspot -->
+                <article class="timeline-item current">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#4A90D9,#3B6BB5);">H</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Senior Software Engineer (Flutter)</h3>
+                                <span class="company">Highspot India</span>
+                            </div>
+                            <span class="timeline-date">May 2024 – Present</span>
+                        </div>
+                        <p class="timeline-domain">Enterprise SaaS · Sales Enablement Platform</p>
+                        <ul class="timeline-highlights">
+                            <li>Built <strong>AI Agent</strong> to automate unit testing – achieved <strong>more then 90%
+                                    coverage</strong>
+                            </li>
+                            <li>Implemented <strong>offline file encryption</strong> </li>
+                            <li>Led <strong>Flutter migration &amp; Material 3</strong> adoption, modernizing the entire
+                                mobile codebase</li>
+                            <li>Built reusable <strong>UI Component library</strong>, reducing UI development time by
+                                standardizing patterns</li>
+                            <li>Refactored legacy modules improving <strong>app performance &amp; stability</strong>
+                                across multiple releases</li>
+                            <li>Drove <strong>CI/CD pipeline improvements</strong> with GitHub Actions &amp; Buildkite,
+                                reducing build failures</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Flutter</span><span>Dart</span><span>Python</span><span>AI Agent</span><span>GitHub
+                                Actions</span><span>Buildkite</span><span>Encryption</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Deloitte -->
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#86BC25,#4B8B00);">D</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Senior Flutter Consultant</h3>
+                                <span class="company">Deloitte India</span>
+                            </div>
+                            <span class="timeline-date">Previous</span>
+                        </div>
+                        <p class="timeline-domain">Enterprise Consulting · Digital Transformation</p>
+                        <ul class="timeline-highlights">
+                            <li>Delivered <strong>enterprise-grade mobile solutions</strong> for large consulting
+                                engagements, meeting strict delivery timelines</li>
+                            <li>Collaborated with <strong>multiple stakeholders</strong> (PMs, designers, backend teams)
+                                to align on architecture &amp; feature priorities</li>
+                            <li>Led <strong>architecture planning &amp; implementation</strong>, establishing scalable
+                                patterns adopted across team projects</li>
+                            <li>Ensured <strong>code quality &amp; best practices</strong> through rigorous review
+                                processes and mentorship</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Flutter</span><span>Dart</span><span>Enterprise</span><span>Architecture</span><span>Stakeholder
+                                Management</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Reliance JIO -->
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#0A3D91,#1565C0);">J</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Flutter Specialist</h3>
+                                <span class="company">Reliance JIO</span>
+                            </div>
+                            <span class="timeline-date">Previous</span>
+                        </div>
+                        <p class="timeline-domain">Telecom · Large-Scale Internal Tools</p>
+                        <ul class="timeline-highlights">
+                            <li>Built <strong>HR Portal(People First)</strong> used by a large employee base, streamlining internal
+                                workforce management</li>
+                            <li>Implemented <strong>GetX based scalable architecture</strong>, ensuring maintainability
+                                as features grew</li>
+                            <li>Integrated <strong>multiple APIs &amp; Crash Analytics</strong>, reducing crash rate and
+                                improving reliability</li>
+                            <li>Delivered features with <strong>high user adoption</strong> across the organization</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Flutter</span><span>BLoC</span><span>REST APIs</span><span>Crash
+                                Analytics</span><span>Enterprise HR</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- IDFC FIRST Bank -->
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#8B1A2B,#C62828);">IF</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Assistant Manager – Android Development</h3>
+                                <span class="company">IDFC FIRST Bank</span>
+                            </div>
+                            <span class="timeline-date">Previous</span>
+                        </div>
+                        <p class="timeline-domain">Fintech · Banking &amp; Financial Services</p>
+                        <ul class="timeline-highlights">
+                            <li>Developed <strong>secure fintech applications</strong> handling sensitive financial data
+                                with compliance standards</li>
+                            <li>Implemented <strong>MVP architecture</strong>, enabling faster iteration and cleaner
+                                separation of concerns</li>
+                            <li>Built <strong>FCM push notifications, caching &amp; data binding</strong> layers,
+                                improving app responsiveness</li>
+                            <li>Contributed to apps serving <strong>millions of banking customers</strong> with high
+                                reliability requirements</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Android</span><span>Kotlin</span><span>Java</span><span>MVP</span><span>FCM</span><span>Fintech
+                                Security</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FreightBro -->
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#FF6F00,#F57C00);">F</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Mobile App Developer</h3>
+                                <span class="company">FreightBro</span>
+                            </div>
+                            <span class="timeline-date">Previous</span>
+                        </div>
+                        <p class="timeline-domain">Logistics · Freight &amp; Shipping Technology</p>
+                        <ul class="timeline-highlights">
+                            <li>Built <strong>shipment booking &amp; tracking app</strong> for both Android &amp; iOS,
+                                enabling real-time freight management</li>
+                            <li>Integrated <strong>REST APIs &amp; IoT connectivity</strong>, connecting physical
+                                shipment sensors to the mobile platform</li>
+                            <li>Delivered features that improved <strong>operational efficiency</strong> for logistics
+                                managers</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Android</span><span>iOS</span><span>REST
+                                APIs</span><span>IoT</span><span>Logistics</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tantragyan -->
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-logo" style="background: linear-gradient(135deg,#7B1FA2,#9C27B0);">T</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Android Developer</h3>
+                                <span class="company">Tantragyan Technology</span>
+                            </div>
+                            <span class="timeline-date">Previous</span>
+                        </div>
+                        <p class="timeline-domain">Software Services · Sales Automation</p>
+                        <ul class="timeline-highlights">
+                            <li>Developed <strong>CRM application</strong> for sales automation, improving lead tracking
+                                &amp; conversion workflows</li>
+                            <li>Built features that streamlined <strong>sales team productivity</strong> with intuitive
+                                mobile interfaces</li>
+                            <li>Gained foundational experience in <strong>Android development &amp; mobile
+                                    architecture</strong></li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Android</span><span>Java</span><span>CRM</span><span>Sales Automation</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Top Projects &amp; Published Apps</h2>
+                <p class="section-subtitle">Production applications shipped across enterprise SaaS, fintech, telecom,
+                    logistics &amp; IoT</p>
+            </div>
+
+            <!-- Published Apps Grid -->
+            <div class="published-apps-grid">
+                <article class="app-card">
+                    <div class="app-card-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg,#4A90D9,#3B6BB5);">H</div>
+                        <div class="app-info">
+                            <h3>Highspot</h3><span class="app-company">Highspot Inc.</span>
+                        </div>
+                    </div>
+                    <div class="app-platforms app-platforms-wrap"><span class="platform-badge android">Android</span><span
+                            class="platform-badge ios">iOS</span><span
+                            class="platform-badge ios">iPad</span><span
+                            class="platform-badge android">Mac</span><span
+                            class="platform-badge android">Windows</span></div>
+                    <p class="app-description">Enterprise sales enablement platform. Built AI-powered test automation
+                        agent, implemented offline encryption for security compliance, led Material 3 migration &amp;
+                        reusable component library.</p>
+                    <div class="app-highlights"><span class="app-highlight-tag">🤖 AI Agent</span><span
+                            class="app-highlight-tag">🔐 Security Audit</span><span class="app-highlight-tag">📱
+                            Material 3</span></div>
+                    <div class="app-footer">
+                        <div class="app-tech">
+                            <span>Flutter</span><span>Dart</span><span>Python</span><span>AI/LLM</span>
+                        </div>
+                        <a href="https://play.google.com/store/search?q=highspot&c=apps&hl=en_IN" target="_blank"
+                            rel="noopener noreferrer" class="app-store-link"><svg viewBox="0 0 24 24"
+                                fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                            </svg> Play Store</a>
+                    </div>
+                </article>
+                <article class="app-card">
+                    <div class="app-card-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg,#0A3D91,#1565C0);">PF</div>
+                        <div class="app-info">
+                            <h3>People First – HR Portal</h3><span class="app-company">Reliance JIO (via MHR)</span>
+                        </div>
+                        <div class="app-platforms"><span class="platform-badge android">Android</span><span
+                                class="platform-badge ios">iOS</span></div>
+                    </div>
+                    <p class="app-description">Enterprise HR portal used by a large employee base for workforce
+                        management, leave tracking &amp; employee self-service. Built with GetX scalable
+                        architecture &amp; crash analytics.</p>
+                    <div class="app-highlights"><span class="app-highlight-tag">👥 Large User Base</span><span
+                            class="app-highlight-tag">🏗 GetX Architecture</span><span class="app-highlight-tag">📊
+                            Analytics</span></div>
+                    <div class="app-footer">
+                        <div class="app-tech"><span>Flutter</span><span>GetX</span><span>REST
+                                APIs</span><span>Analytics</span></div>
+                        <a href="https://play.google.com/store/search?q=people+first+app&c=apps&hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="app-store-link"><svg viewBox="0 0 24 24"
+                                fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                            </svg> Play Store</a>
+                    </div>
+                </article>
+                <article class="app-card">
+                    <div class="app-card-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg,#00897B,#00695C);">A</div>
+                        <div class="app-info">
+                            <h3>Aatmunn – Work Safety</h3><span class="app-company">Guardhat Inc (via Deloitte)</span>
+                        </div>
+                        <div class="app-platforms"><span class="platform-badge android">Android</span><span
+                                class="platform-badge ios">iOS</span></div>
+                    </div>
+                    <p class="app-description">Cutting-edge tool for work safety &amp; collaboration in enterprise
+                        environments. Delivered as part of Deloitte consulting engagement with architecture planning
+                        &amp; quality delivery.</p>
+                    <div class="app-highlights"><span class="app-highlight-tag">🏢 Enterprise</span><span
+                            class="app-highlight-tag">🔧 Architecture</span><span class="app-highlight-tag">🤝
+                            Consulting</span></div>
+                    <div class="app-footer">
+                        <div class="app-tech">
+                            <span>Flutter</span><span>Dart</span><span>Architecture</span><span>Enterprise</span>
+                        </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.aatmunn.uma&hl=en_IN" target="_blank"
+                            rel="noopener noreferrer" class="app-store-link"><svg viewBox="0 0 24 24"
+                                fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                            </svg> Play Store</a>
+                    </div>
+                </article>
+                <article class="app-card">
+                    <div class="app-card-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg,#FF6F00,#F57C00);">F</div>
+                        <div class="app-info">
+                            <h3>Freightify – Shipment Tracker</h3><span class="app-company">FreightBro</span>
+                        </div>
+                        <div class="app-platforms"><span class="platform-badge android">Android</span><span
+                                class="platform-badge ios">iOS</span></div>
+                    </div>
+                    <p class="app-description">Real-time shipment booking &amp; tracking platform for logistics
+                        managers. REST API integration &amp; IoT connectivity for connecting physical shipment sensors.
+                    </p>
+                    <div class="app-highlights"><span class="app-highlight-tag">🚚 Real-Time Tracking</span><span
+                            class="app-highlight-tag">📡 IoT Connected</span><span class="app-highlight-tag">📦
+                            Logistics</span></div>
+                    <div class="app-footer">
+                        <div class="app-tech"><span>Android</span><span>iOS</span><span>REST APIs</span><span>IoT</span>
+                        </div>
+                        <a href="https://freightbro.en.aptoide.com/app" target="_blank" rel="noopener noreferrer"
+                            class="app-store-link"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                            </svg> View App</a>
+                    </div>
+                </article>
+                <article class="app-card">
+                    <div class="app-card-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg,#7B1FA2,#9C27B0);">E</div>
+                        <div class="app-info">
+                            <h3>Edge CRM</h3><span class="app-company">Tantragyan Technologies</span>
+                        </div>
+                        <div class="app-platforms"><span class="platform-badge android">Android</span></div>
+                    </div>
+                    <p class="app-description">Sales automation CRM tool for field sales teams. Built lead tracking,
+                        conversion workflows &amp; customer management features for sales team productivity.</p>
+                    <div class="app-highlights"><span class="app-highlight-tag">📈 Sales Automation</span><span
+                            class="app-highlight-tag">👤 Lead Management</span><span class="app-highlight-tag">📊
+                            CRM</span></div>
+                    <div class="app-footer">
+                        <div class="app-tech"><span>Android</span><span>Java</span><span>CRM</span><span>REST
+                                APIs</span></div>
+                        <a href="https://play.google.com/store/apps/details?id=com.edgeforselec&hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="app-store-link"><svg viewBox="0 0 24 24"
+                                fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+                            </svg> Play Store</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TECH STACK SECTION ==================== -->
+    <section class="section tech-stack" id="tech-stack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Skills</span>
+                <h2 class="section-title">Technology Stack</h2>
+            </div>
+            <div class="stack-grid">
+                <div class="stack-category">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">📱</span>
+                        Mobile &amp; Cross-Platform
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">Flutter</div>
+                        <div class="stack-item">Dart</div>
+                        <div class="stack-item">Android (Kotlin/Java)</div>
+                        <div class="stack-item">iOS</div>
+                        <div class="stack-item">Material 3</div>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">🏗</span>
+                        Architecture &amp; Patterns
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">BLoC</div>
+                        <div class="stack-item">Provider</div>
+                        <div class="stack-item">GetX</div>
+                        <div class="stack-item">MVVM</div>
+                        <div class="stack-item">Clean Architecture</div>
+                    </div>
+                </div>
+                <div class="stack-category highlight">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">🤖</span>
+                        AI &amp; Automation
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">Python (Automation Scripts)</div>
+                        <div class="stack-item">GitHub Actions</div>
+                        <div class="stack-item">Buildkite</div>
+                        <div class="stack-item">CI/CD Workflow Engineering</div>
+                        <div class="stack-item">Coverage Reporting Automation</div>
+                        <div class="stack-item">AI Agent Design</div>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">🔐</span>
+                        Security &amp; Backend
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">File Encryption</div>
+                        <div class="stack-item">Secure Storage</div>
+                        <div class="stack-item">REST APIs</div>
+                        <div class="stack-item">Firebase</div>
+                        <div class="stack-item">GraphQL</div>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">🛠</span>
+                        Tools &amp; Platforms
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">Git</div>
+                        <div class="stack-item">Docker</div>
+                        <div class="stack-item">Gradle</div>
+                        <div class="stack-item">Fastlane</div>
+                        <div class="stack-item">Jira</div>
+                        <div class="stack-item">Figma</div>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="stack-category-title">
+                        <span class="stack-icon">🧪</span>
+                        Testing &amp; Quality
+                    </h3>
+                    <div class="stack-items">
+                        <div class="stack-item">Unit Testing</div>
+                        <div class="stack-item">Widget Testing</div>
+                        <div class="stack-item">Integration Testing</div>
+                        <div class="stack-item">E2E Automation (Patrol)</div>
+                        <div class="stack-item">BrowserStack</div>
+                        <div class="stack-item">Code Review</div>
+                        <div class="stack-item">LCOV / Coverage</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PHILOSOPHY SECTION ==================== -->
+    <section class="section philosophy" id="philosophy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Mindset</span>
+                <h2 class="section-title">Leadership &amp; Engineering Philosophy</h2>
+            </div>
+            <div class="philosophy-content">
+                <blockquote class="philosophy-quote">
+                    "I believe in building systems that multiply team productivity. AI-powered automation,
+                    reusable architecture, and security-first design are investments that scale engineering output."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BLOG / ARTICLES SECTION ==================== -->
+    <section class="section blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Writing</span>
+                <h2 class="section-title">Blog &amp; Articles</h2>
+            </div>
+            <div class="blog-grid">
+                <a href="https://yatindeokar33.medium.com/dynamic-multi-form-in-flutter-with-validation-and-widgets-e59585f2b6b6" target="_blank" rel="noopener noreferrer" class="blog-card">
+                    <div class="blog-card-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42zm2.04 0c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75c.66 0 1.19 2.58 1.19 5.75z"/>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <h3>Dynamic Multi-Form in Flutter</h3>
+                        <p>With Validation and Widgets — a deep dive into building dynamic, validated multi-step forms in Flutter.</p>
+                        <span class="blog-read-more">Read on Medium →</span>
+                    </div>
+                </a>
+                <a href="https://yatindeokar33.medium.com/" target="_blank" rel="noopener noreferrer" class="blog-card blog-card-cta">
+                    <div class="blog-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                            <path d="M12 20h9"></path>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <h3>More on Medium</h3>
+                        <p>Explore all my articles on Flutter, mobile architecture, and engineering best practices.</p>
+                        <span class="blog-read-more">Visit Profile →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BEYOND CODE SECTION ==================== -->
+    <section class="section beyond-code" id="beyond-code">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Beyond Code</span>
+                <h2 class="section-title">When I'm Not Coding</h2>
+            </div>
+            <div class="beyond-grid">
+                <div class="beyond-item">
+                    <span class="beyond-icon">🎨</span>
+                    <h3>Painting</h3>
+                    <p>Expressing creativity on canvas with colors and brush strokes</p>
+                </div>
+                <div class="beyond-item">
+                    <span class="beyond-icon">📱</span>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing mobile interfaces and publishing concepts on UpLabs</p>
+                </div>
+                <div class="beyond-item">
+                    <span class="beyond-icon">🎵</span>
+                    <h3>Music &amp; Singing</h3>
+                    <p>Finding rhythm and melody in everyday moments</p>
+                </div>
+                <div class="beyond-item">
+                    <span class="beyond-icon">✂️</span>
+                    <h3>Crafting</h3>
+                    <p>Building things with hands — the original maker spirit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Let's Build Something Great</h2>
+                <p class="section-subtitle">Open to Senior, Lead, and Staff Flutter Engineer roles at product-driven
+                    companies</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-cards">
+                    <a href="mailto:yatindeokar33@gmail.com" class="contact-card" id="contactEmail">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28"
+                                height="28">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Email</h3>
+                        <p>yatindeokar33@gmail.com</p>
+                    </a>
+                    <a href="https://github.com/yatindeokar" target="_blank" rel="noopener noreferrer"
+                        class="contact-card" id="contactGitHub">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>github.com/yatindeokar</p>
+                    </a>
+                    <a href="https://in.linkedin.com/in/yatin-deokar-673a30106" target="_blank" rel="noopener noreferrer"
+                        class="contact-card" id="contactLinkedIn">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>in.linkedin.com/in/yatin-deokar-673a30106</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">YD</span>
+                    <p>Yatin Deokar · Senior Software Engineer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Yatin Deokar. Engineered with precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Success Toast -->
+    <div class="download-toast" id="downloadToast">
+        <div class="toast-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="28" height="28">
+                <path class="toast-check" d="M20 6L9 17l-5-5"></path>
+            </svg>
+        </div>
+        <div class="toast-content">
+            <p class="toast-title">Resume Downloaded!</p>
+            <p class="toast-message">Thank you for your interest. Let's build something amazing together!</p>
+        </div>
+        <div class="toast-progress"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

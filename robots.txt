@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yatindeokar.github.io/sitemap.xml
