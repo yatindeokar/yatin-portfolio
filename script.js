@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroCanvas();
   initCustomCursor();
   initDownloadResume();
+  initTimelineToggles();
 });
 
 /* ==================== THEME TOGGLE ==================== */
@@ -865,4 +866,15 @@ function initDownloadResume() {
       container.remove();
     }, 2500);
   }
+}
+
+function initTimelineToggles() {
+  document.querySelectorAll('.timeline-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const highlights = btn.nextElementSibling;
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !isExpanded);
+      highlights.classList.toggle('expanded');
+    });
+  });
 }
