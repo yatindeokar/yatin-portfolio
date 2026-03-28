@@ -4,7 +4,7 @@ Professional portfolio website for **Yatin I. Deokar** — Senior Flutter Engine
 
 ## 🚀 Live Demo
 
-[https://yatindeokar.github.io](https://yatindeokar.github.io)
+[https://yatin-deokar-portfolio.netlify.app/](https://yatin-deokar-portfolio.netlify.app/)
 
 ## ✨ Features
 
