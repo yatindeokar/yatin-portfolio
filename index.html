@@ -57,28 +57,62 @@
 
     <!-- Structured Data for SEO -->
     <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Yatin Deokar",
-    "jobTitle": "Senior Software Engineer (Flutter)",
-    "description": "Senior Software Engineer with 10+ years of experience building scalable, secure, AI-assisted mobile systems.",
-    "url": "https://yatin-deokar-portfolio.netlify.app/",
-    "image": "https://yatin-deokar-portfolio.netlify.app/profile.jpg",
-    "email": "yatindeokar33@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Hyderabad",
-      "addressCountry": "IN"
-    },
-    "sameAs": [
-      "https://github.com/yatindeokar",
-      "https://in.linkedin.com/in/yatin-deokar-673a30106",
-      "https://yatindeokar33.medium.com/"
-    ],
-    "knowsAbout": ["Flutter", "Dart", "Android", "AI Automation", "Mobile Architecture", "Enterprise Security"]
-  }
-  </script>
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Yatin Deokar – Portfolio",
+          "url": "https://yatin-deokar-portfolio.netlify.app/",
+          "description": "Portfolio of Yatin Deokar – Senior Software Engineer with 10+ years of experience in Flutter, Android, and AI-driven automation.",
+          "publisher": {
+            "@type": "Person",
+            "name": "Yatin Deokar"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "mainEntity": {
+            "@type": "Person",
+            "name": "Yatin Deokar",
+            "jobTitle": "Senior Software Engineer (Flutter)",
+            "description": "Senior Software Engineer with 10+ years of experience building scalable, secure, AI-assisted mobile systems.",
+            "url": "https://yatin-deokar-portfolio.netlify.app/",
+            "image": "https://yatin-deokar-portfolio.netlify.app/profile.jpg",
+            "email": "yatindeokar33@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Hyderabad",
+              "addressCountry": "IN"
+            },
+            "sameAs": [
+              "https://github.com/yatindeokar",
+              "https://in.linkedin.com/in/yatin-deokar-673a30106",
+              "https://yatindeokar33.medium.com/"
+            ],
+            "knowsAbout": ["Flutter", "Dart", "Android", "AI Automation", "Mobile Architecture", "Enterprise Security"],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Highspot"
+            }
+          },
+          "dateCreated": "2026-01-01",
+          "dateModified": "2026-03-28"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://yatin-deokar-portfolio.netlify.app/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
